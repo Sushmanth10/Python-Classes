@@ -93,9 +93,38 @@
 #     elif(digit < second and third <digit):
 #         third = digit
 #     n //= 10
-# print(largest)
-# print(second)
 # print(third)
 
 
 
+# reverse of a number
+# n = 58392
+# rev = 0
+# for i in range(1,n):
+#     if n==0 : break
+#     digit = n%10
+#     rev= rev*10 + digit
+#     n //= 10
+# print(rev)
+
+# count
+# n = 5253555
+# count = 0
+# for i in range(1,n):
+#     if n==0 : break
+#     digit = n%10
+#     if(digit == 5) : count += 1
+#     n //= 10
+# print(count)
+
+
+# n =24862
+# for i in range(1,n):
+#     if n==0: break
+#     digit = n%10
+#     if(not(digit%2==0)):
+#         print("All are not even numbers")
+#         break
+#     else:
+#         print("All are even numbers")
+#     n //= 10
